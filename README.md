@@ -29,7 +29,13 @@ M.Sc. in IT Engineering (Computer Networks), Amirkabir University of Technology.
 
 ### Open source
 
-This account is home to my personal open-source projects. [yuc](https://github.com/mpzadmin/yuc) is the shared repository from a C++ class I taught at Yazd University.
+**Rust**
+
+- [persian-calendar](https://github.com/mpzadmin/persian-calendar): Solar Hijri (Persian) calendar library with validated date conversion, parsing, formatting and day arithmetic
+
+**Teaching**
+
+- [yuc](https://github.com/mpzadmin/yuc) is the shared repository from a C++ class I taught at Yazd University.
 
 ### Contact
 
