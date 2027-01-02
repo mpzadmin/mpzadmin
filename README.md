@@ -33,6 +33,7 @@ M.Sc. in IT Engineering (Computer Networks), Amirkabir University of Technology.
 
 - [persian-calendar](https://github.com/mpzadmin/persian-calendar): Solar Hijri (Persian) calendar library with validated date conversion, parsing, formatting and day arithmetic
 - [persian-numbers](https://github.com/mpzadmin/persian-numbers): whole numbers to Persian words and back, as cardinals and ordinals
+- [persian-text](https://github.com/mpzadmin/persian-text): conservative Persian text normalization, digit conversion and number reading
 
 **Teaching**
 
